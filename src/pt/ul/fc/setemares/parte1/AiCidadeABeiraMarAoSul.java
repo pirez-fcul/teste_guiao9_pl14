@@ -25,7 +25,7 @@ public class AiCidadeABeiraMarAoSul {
     public static void seteMares() {
         // Por defeito rapido = false (modo lento), usado so durante o desenvolvimento. Antes de
         // publicar, passar rapido = true!
-        seteMares(false);
+        seteMares(true);
     }
 
     public static void seteMares(boolean rapido) {
@@ -44,7 +44,7 @@ public class AiCidadeABeiraMarAoSul {
         fogoDeOutraSorte2();
         // TODO: este valor de espera foi usado para simular uma rede lenta.
         // Mudar para 0 quando acabarem os testes, senão fica tudo lentíssimo.
-        SigoParaOSul.foramTantasAsTormentas(1000 * 10);
+        SigoParaOSul.foramTantasAsTormentas(0);
         SigoParaOSul.queTivemosDeEnfrentar();
     }
 

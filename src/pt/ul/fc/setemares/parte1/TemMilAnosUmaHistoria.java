@@ -33,10 +33,10 @@ public class TemMilAnosUmaHistoria {
         System.out.println("Há mil anos de memórias a contar");
         // esta espera ativa serve apenas para imitar um cálculo demorado. Não esquecer de
         // a tirar antes de publicar. Caso contrário demora imenso tempo!
-        long fim = System.nanoTime() + 5_000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
+        // long fim = System.nanoTime() + 5_000 * 1_000_000L;
+        // while (System.nanoTime() < fim) {
+        //     espera ativa
+        // }
         aiCidadeABeiraMarAzul();
         seOsMaresSaoSoSete();
     }
